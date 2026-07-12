@@ -4,7 +4,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité — Grapp'
 
-*Dernière mise à jour : 10 juillet 2026*
+*Dernière mise à jour : 12 juillet 2026*
 
 Grapp' est une application mobile qui met en relation des voisins pour vendre ou donner les surplus de leurs jardins (fruits, légumes, herbes, plantes et graines). Cette politique explique, en français simple, quelles données nous collectons, pourquoi, combien de temps nous les gardons et quels sont vos droits.
 
@@ -112,7 +112,7 @@ Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une 
 
 - Chaque donnée n'est accessible qu'à son propriétaire ou aux personnes concernées (règles d'accès appliquées directement par la base de données et testées automatiquement).
 - Connexions chiffrées de bout en bout entre l'app et nos serveurs (HTTPS).
-- Mots de passe chiffrés, jamais lisibles, avec vérification contre les mots de passe compromis connus.
+- Mots de passe chiffrés, jamais lisibles.
 - Codes de retrait générés aléatoirement côté serveur, avec blocage après 5 tentatives erronées.
 
 ## 8. Âge minimum
