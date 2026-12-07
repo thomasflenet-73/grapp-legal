@@ -2,7 +2,7 @@
 title: Politique de confidentialité
 ---
 
-# Politique de confidentialité — Grapp'
+# Politique de confidentialité de Grapp'
 
 *Dernière mise à jour : 12 juillet 2026*
 
@@ -14,7 +14,7 @@ Notre principe de départ : **collecter le strict minimum**. Pas de publicité, 
 
 Le responsable du traitement est :
 
-**Thomas Flenet** — éditeur de l'application Grapp'
+**Thomas Flenet**, éditeur de l'application Grapp'
 Contact : **thomas.flenet73@gmail.com**
 
 Pour toute question sur vos données ou pour exercer vos droits, écrivez à cette adresse.
@@ -25,13 +25,13 @@ Pour toute question sur vos données ou pour exercer vos droits, écrivez à cet
 - **Adresse e-mail** et **mot de passe** (stocké uniquement sous forme chiffrée, nous ne pouvons pas le lire).
 - **Pseudo** (visible des autres utilisateurs) et **photo de profil** (facultative).
 - **Numéro de téléphone** : facultatif, et s'il est renseigné, **il n'est jamais visible d'aucun autre utilisateur**.
-- **Quartier** : le nom et le point central de votre quartier (par exemple « Chambéry — Bissy »). **Jamais votre adresse, jamais votre position exacte.**
+- **Quartier** : le nom et le point central de votre quartier (par exemple « Chambéry, Bissy »). **Jamais votre adresse, jamais votre position exacte.**
 
-### Votre localisation — ce que nous ne stockons pas
+### Votre localisation : ce que nous ne stockons pas
 La protection de votre position est notre priorité, parce que Grapp' organise des rencontres entre voisins :
 
 - Votre position GPS sert uniquement, au moment où vous l'utilisez, à déterminer votre quartier ou à trier les annonces par distance. **Elle n'est jamais enregistrée.**
-- Seul le point central de votre **quartier** est conservé — une zone, pas un point précis.
+- Seul le point central de votre **quartier** est conservé : une zone, pas un point précis.
 - Les distances affichées sont approximatives (« à ~1,2 km »), jamais un point sur une carte.
 - Les photos que vous publiez sont **ré-encodées avant l'envoi : les métadonnées (dont les coordonnées GPS intégrées par votre téléphone) sont supprimées**.
 - Votre adresse de retrait exacte n'existe nulle part dans nos bases : si vous choisissez de la donner, c'est vous qui l'écrivez librement dans la messagerie, à la personne de votre choix, après une réservation.
@@ -39,20 +39,20 @@ La protection de votre position est notre priorité, parce que Grapp' organise d
 ### Votre activité dans l'app
 - **Annonces** : titre, description, photos, catégorie, poids, prix, quartier de publication.
 - **Réservations** : annonce concernée, montants, dates, statut, code de retrait.
-- **Messages** échangés avec les autres utilisateurs (texte uniquement). Ils ne sont lisibles que par les deux participants — et par la modération en cas de signalement.
+- **Messages** échangés avec les autres utilisateurs (texte uniquement). Ils ne sont lisibles que par les deux participants, et par la modération en cas de signalement.
 - **Avis** : note (1 à 5) et commentaire éventuel, liés à une transaction réellement conclue.
 - **Signalements** que vous déposez ou qui visent votre contenu, et les décisions de modération associées.
 - **Blocages** : la liste des utilisateurs que vous avez bloqués (invisible pour eux).
 
 ### Notifications
-- Un **jeton technique d'appareil** (fourni par Expo/Apple/Google) pour vous envoyer les notifications push : nouvelle réservation, nouveau message, rappels. Uniquement des notifications liées à votre activité — **jamais de publicité**. Il est supprimé quand vous vous déconnectez.
+- Un **jeton technique d'appareil** (fourni par Expo/Apple/Google) pour vous envoyer les notifications push : nouvelle réservation, nouveau message, rappels. Uniquement des notifications liées à votre activité, **jamais de publicité**. Il est supprimé quand vous vous déconnectez.
 
-### Paiement en ligne — jamais chez nous
+### Paiement en ligne : jamais chez nous
 Le paiement en ligne est opéré par **Stripe**, notre prestataire de paiement :
 
 - **Votre numéro de carte ne touche jamais nos serveurs** : il est saisi directement dans le module de paiement Stripe.
 - Pour les vendeurs qui activent le paiement en ligne : la vérification d'identité (KYC) et l'IBAN sont collectés **directement par Stripe**, qui agit alors aussi comme responsable de traitement selon sa propre politique de confidentialité ([stripe.com/fr/privacy](https://stripe.com/fr/privacy)).
-- Nous ne conservons que les références techniques des transactions (identifiants, montants, statuts) — jamais de données bancaires.
+- Nous ne conservons que les références techniques des transactions (identifiants, montants, statuts), jamais de données bancaires.
 
 ### Données techniques
 - Journaux techniques (logs) des serveurs, conservés 30 jours, sans contenu de messages, sans position et sans données bancaires.
@@ -79,10 +79,10 @@ Les durées ci-dessous sont appliquées automatiquement par des purges quotidien
 | Annonces expirées et leurs photos | **12 mois** |
 | Messages | **12 mois** après le dernier message de la conversation |
 | Réservations sans paiement en ligne | **12 mois** après leur clôture |
-| Réservations payées en ligne | **5 ans** (durée de prescription légale) — en cas de suppression de compte, elles sont **anonymisées** : les montants et dates restent comme écriture comptable, votre identité en est coupée |
+| Réservations payées en ligne | **5 ans** (durée de prescription légale). En cas de suppression de compte, elles sont **anonymisées** : les montants et dates restent comme écriture comptable, votre identité en est coupée |
 | Notifications envoyées | **30 jours** |
 | Journaux techniques | **30 jours** |
-| Données bancaires (carte, IBAN, pièces d'identité) | **Jamais stockées chez nous** — conservées par Stripe selon ses obligations légales propres |
+| Données bancaires (carte, IBAN, pièces d'identité) | **Jamais stockées chez nous**, conservées par Stripe selon ses obligations légales propres |
 
 ## 5. Qui a accès à vos données
 
